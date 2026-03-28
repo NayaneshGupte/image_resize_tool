@@ -1,0 +1,10 @@
+# Ignore all files and directories
+*
+
+# Allow app.py, README.md, and .gitignore
+!app.py
+!README.md
+!.gitignore
+
+# Ignore any subdirectories except if they contain allowed files (not needed here but good practice)
+!/**/
